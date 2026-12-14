@@ -1,0 +1,72 @@
+:root {
+  /* Native 19" 3U Hardware Rack Geometry */
+  --rack-width: 1440px;
+  --rack-height: 760px;
+  --walnut-width: 28px;
+  --faceplate-width: 1384px;
+  --global-bar-height: 64px;
+  --body-height: 696px;
+  --signal-bar-height: 56px;
+  --workspace-height: 640px;
+  --main-col-width: 1160px;
+  --output-col-width: 224px;
+
+  /* Studio Void & Hardware Material Palette */
+  --void-bg: #0d0f11;
+  --walnut-base: #3a2316;
+  --walnut-dark: #25150c;
+  --walnut-highlight: #4f3120;
+
+  --alu-base: #b7b8b6;
+  --alu-highlight: #dedfdb;
+  --alu-mid: #a6a8a5;
+  --alu-shadow: #7f817e;
+  --alu-deep-edge: #5d5f5c;
+  --silkscreen-dark: #181b1d;
+  --silkscreen-muted: #464a4c;
+
+  /* Matte Graphite Recessed Chassis */
+  --graphite-bg: #181b1d;
+  --graphite-panel: #1d2124;
+  --graphite-elevated: #22272b;
+  --graphite-well: #121517;
+  --graphite-bezel-dark: #0c0e10;
+  --graphite-bezel-light: #2a2f33;
+  --graphite-line: #282d32;
+
+  /* Turquoise Segmented VFD Displays */
+  --vfd-bg: #101923;
+  --vfd-border: #1e3240;
+  --vfd-text: #82e5ef;
+  --vfd-text-dim: #3d7982;
+  --vfd-amber: #d5bb43;
+
+  /* Tactile Controls & LEDs */
+  --led-red-on: #e83835;
+  --led-red-off: #3b1818;
+  --led-green-on: #52cc55;
+  --led-yellow-on: #d5bb43;
+
+  /* 16-Segment LED Meter Colors */
+  --meter-green: #52cc55;
+  --meter-yellow: #d5bb43;
+  --meter-red: #ef4840;
+  --meter-off: #171d20;
+
+  /* Button Surfaces */
+  --btn-bg-top: #32373c;
+  --btn-bg-bottom: #23272b;
+  --btn-border: #111315;
+  --btn-highlight: #464c52;
+  --btn-text: #d6d9db;
+
+  --btn-alu-top: #c8cac7;
+  --btn-alu-bottom: #a5a7a4;
+  --btn-alu-border: #6f716e;
+  --btn-alu-text: #181b1d;
+
+  /* Typography */
+  --font-display: 'Barlow Condensed', 'DIN Condensed', 'Arial Narrow', sans-serif;
+  --font-ui: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', monospace;
+}
